@@ -199,3 +199,6 @@ El arte promocional de Simon y el logo conservan su autoría. Véase
 
 El cliente y el servidor se cargan como módulos separados. La licencia del código del repositorio
 no sustituye las licencias del SDK, el motor o los recursos del juego.
+
+
+[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/2550-cry-of-fear/)
